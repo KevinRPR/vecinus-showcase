@@ -21,6 +21,15 @@ Vecinus es una plataforma comercial para la administración de condominios y el 
 
 Este repositorio presenta el producto y su ingeniería. El código de las aplicaciones se mantiene privado.
 
+## Explora las demos
+
+<p align="center">
+  <a href="https://vecinus.app/demo/resident/demo_access.php"><img src="https://img.shields.io/badge/Demo%20propietario-5E8B7E?style=for-the-badge" alt="Demo propietario"></a>
+  <a href="https://vecinus.app/demo/admin/demo_access.php?scope=admin"><img src="https://img.shields.io/badge/Demo%20administraci%C3%B3n-334155?style=for-the-badge" alt="Demo administración"></a>
+</p>
+
+Vistas de solo lectura con datos ficticios, sin introducir credenciales. El envío de pagos y los cambios administrativos están deshabilitados.
+
 ## Vista del producto
 
 <table align="center">
@@ -39,11 +48,11 @@ Este repositorio presenta el producto y su ingeniería. El código de las aplica
 <table align="center">
   <tr>
     <th align="center">Página pública</th>
-    <th align="center">Dashboard mensual · Estado inicial</th>
+    <th align="center">Administración · Dashboard de muestra</th>
   </tr>
   <tr>
     <td align="center" valign="middle" width="50%"><p align="center"><a href="media/website.png"><img src="media/website.png" alt="Página pública" width="440"></a></p></td>
-    <td align="center" valign="middle" width="50%"><p align="center"><a href="media/dashboard.png"><img src="media/dashboard.png" alt="Dashboard mensual · Estado inicial" width="440"></a></p></td>
+    <td align="center" valign="middle" width="50%"><p align="center"><a href="media/dashboard.png"><img src="media/dashboard.png" alt="Administración · Dashboard de muestra" width="440"></a></p></td>
   </tr>
 </table>
 
@@ -58,10 +67,13 @@ Este repositorio presenta el producto y su ingeniería. El código de las aplica
   </tr>
 </table>
 
+<p align="center"><strong>Dashboard del propietario · Datos ficticios</strong></p>
+<p align="center"><a href="media/resident-dashboard.png"><img src="media/resident-dashboard.png" alt="Dashboard del propietario · Datos ficticios" width="900"></a></p>
+
 <p align="center"><strong>Administración · Notificación de presupuesto</strong></p>
 <p align="center"><a href="media/budget-preview.webp"><img src="media/budget-preview.webp" alt="Presentación de notificación de presupuesto" width="900"></a></p>
 
-<sub>Las pantallas web se renderizaron localmente sin datos de producción. El dashboard muestra el estado inicial sin condominio seleccionado. La imagen de presupuesto es material de presentación; WhatsApp utiliza “Residencias Demo”. Las capturas se abren a tamaño completo. <a href="media/README.md">Contexto del material</a>.</sub>
+<sub>Las dos capturas de dashboards muestran las demos publicadas de solo lectura con datos ficticios. La web y las pantallas de acceso se renderizaron localmente sin datos de producción. La imagen de presupuesto es material de presentación; WhatsApp utiliza “Residencias Demo”. Las capturas se abren a tamaño completo. <a href="media/README.md">Contexto del material</a>.</sub>
 
 ## El problema
 

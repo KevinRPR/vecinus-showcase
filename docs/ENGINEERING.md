@@ -60,6 +60,10 @@ Keeping these responsibilities separate makes expiration and recovery behavior e
 
 These are development checks, not a claim of a penetration test or a complete production acceptance test. Native device builds, live push delivery, payment authorization and all administrative workflows require their own environment checks. Automated text scanning cannot certify the contents of screenshots or video frames.
 
+## Public demonstrations
+
+The resident and administration previews use an independent database populated with synthetic data. They provide read-only views; financial submissions and administrative changes are disabled. The commercial product source and operational data remain private.
+
 ## Product and release boundaries
 
 The commercial website and web interfaces are part of the product presentation. The Flutter client is an additional resident experience; native store identity, signing and distribution remain separate release work.

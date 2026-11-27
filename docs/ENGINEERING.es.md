@@ -60,6 +60,10 @@ Separar ambas responsabilidades facilita probar el comportamiento ante expiracio
 
 Son comprobaciones de desarrollo; no acreditan una prueba de penetración ni una aceptación integral en producción. Las compilaciones nativas, la entrega real de notificaciones, la autorización de pagos y los flujos administrativos necesitan sus propias verificaciones de entorno. El análisis automático de texto no certifica el contenido de imágenes o videos.
 
+## Demostraciones públicas
+
+Las vistas del propietario y de administración utilizan una base independiente con datos ficticios. Son de solo lectura; los envíos financieros y los cambios administrativos están deshabilitados. El código comercial y los datos operativos se mantienen privados.
+
 ## Límites del producto y de las entregas
 
 La página comercial y las interfaces web forman parte de la presentación del producto. El cliente Flutter es una experiencia adicional para residentes; la identidad, firma y distribución en tiendas siguen siendo trabajo de release independiente.

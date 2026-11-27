@@ -21,6 +21,15 @@ Vecinus is a commercial platform for condominium administration and resident sel
 
 This repository presents the product and its engineering. The application source is maintained privately.
 
+## Explore the demos
+
+<p align="center">
+  <a href="https://vecinus.app/demo/resident/demo_access.php"><img src="https://img.shields.io/badge/Resident%20demo-5E8B7E?style=for-the-badge" alt="Resident demo"></a>
+  <a href="https://vecinus.app/demo/admin/demo_access.php?scope=admin"><img src="https://img.shields.io/badge/Admin%20demo-334155?style=for-the-badge" alt="Admin demo"></a>
+</p>
+
+Read-only previews with synthetic data. No credentials are required. The interface is in Spanish; payment submission and administrative changes are disabled.
+
 ## Product preview
 
 <table align="center">
@@ -39,11 +48,11 @@ This repository presents the product and its engineering. The application source
 <table align="center">
   <tr>
     <th align="center">Public website</th>
-    <th align="center">Monthly dashboard · Initial state</th>
+    <th align="center">Administration · Sample dashboard</th>
   </tr>
   <tr>
     <td align="center" valign="middle" width="50%"><p align="center"><a href="media/website.png"><img src="media/website.png" alt="Public website" width="440"></a></p></td>
-    <td align="center" valign="middle" width="50%"><p align="center"><a href="media/dashboard.png"><img src="media/dashboard.png" alt="Monthly dashboard · Initial state" width="440"></a></p></td>
+    <td align="center" valign="middle" width="50%"><p align="center"><a href="media/dashboard.png"><img src="media/dashboard.png" alt="Administration · Sample dashboard" width="440"></a></p></td>
   </tr>
 </table>
 
@@ -58,10 +67,13 @@ This repository presents the product and its engineering. The application source
   </tr>
 </table>
 
+<p align="center"><strong>Resident dashboard · Synthetic data</strong></p>
+<p align="center"><a href="media/resident-dashboard.png"><img src="media/resident-dashboard.png" alt="Resident dashboard · Synthetic data" width="900"></a></p>
+
 <p align="center"><strong>Administration · Budget notification</strong></p>
 <p align="center"><a href="media/budget-preview.webp"><img src="media/budget-preview.webp" alt="Budget notification presentation" width="900"></a></p>
 
-<sub>Web screens were rendered locally without production data. The dashboard shows the initial state with no condominium selected. The budget image is presentation material; the WhatsApp recording uses “Residencias Demo”. Screenshots open at full size. <a href="media/README.md">Media context</a>.</sub>
+<sub>The two dashboard captures show the deployed read-only demos with synthetic data. Website and sign-in screens were rendered locally without production data. The budget image is presentation material; the WhatsApp recording uses “Residencias Demo”. Screenshots open at full size. <a href="media/README.md">Media context</a>.</sub>
 
 ## The problem
 
